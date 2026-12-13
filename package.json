@@ -1,0 +1,22 @@
+{
+  "name": "orahako-plugin-2048",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "node --test test/*.test.ts",
+    "pack": "orahako pack . community.game-2048-1.0.0.zip --strict",
+    "inspect": "orahako inspect community.game-2048-1.0.0.zip"
+  },
+  "dependencies": {
+    "react": "^19.0.0"
+  },
+  "devDependencies": {
+    "@orahako/cli": "^0.3.7",
+    "@orahako/sdk": "^0.3.7",
+    "@orahako/ui-primitives": "^0.3.7",
+    "@types/react": "^19.0.0",
+    "typescript": "^5.8.0"
+  }
+}
